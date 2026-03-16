@@ -1,0 +1,44 @@
+name: playanjo
+description: "PlayAnjo Music Player"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Auth
+  google_sign_in: ^7.2.0
+
+  # API
+  dio: ^5.9.2
+
+  # Session Cookie
+  cookie_jar: ^4.0.9
+  dio_cookie_manager: ^3.4.0
+
+  # Storage
+  path_provider: ^2.1.5
+
+  # Environment
+  flutter_dotenv: ^6.0.0
+  just_audio: ^0.10.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
